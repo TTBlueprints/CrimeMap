@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/blueprints/Documents/VSCode/CrimeMap/build",
+  "command": "/usr/bin/clang++   -g -o CMakeFiles/crimemap.dir/src/datacollector.cpp.o -c /home/blueprints/Documents/VSCode/CrimeMap/src/datacollector.cpp",
+  "file": "/home/blueprints/Documents/VSCode/CrimeMap/src/datacollector.cpp",
+  "output": "CMakeFiles/crimemap.dir/src/datacollector.cpp.o"
+}
+]

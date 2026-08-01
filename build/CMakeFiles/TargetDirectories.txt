@@ -1,0 +1,3 @@
+/home/blueprints/Documents/VSCode/CrimeMap/build/CMakeFiles/crimemap.dir
+/home/blueprints/Documents/VSCode/CrimeMap/build/CMakeFiles/edit_cache.dir
+/home/blueprints/Documents/VSCode/CrimeMap/build/CMakeFiles/rebuild_cache.dir

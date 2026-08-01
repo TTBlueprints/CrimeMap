@@ -1,0 +1,1 @@
+/usr/bin/clang++ -g -Xlinker --dependency-file=CMakeFiles/crimemap.dir/link.d CMakeFiles/crimemap.dir/src/datacollector.cpp.o -o crimemap

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/blueprints/Documents/VSCode/CrimeMap/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
